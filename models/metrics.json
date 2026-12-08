@@ -1,0 +1,21 @@
+{
+  "dataset": "CIFAR-10",
+  "test_images": 10000,
+  "ml_training_images": 25000,
+  "cnn_training_images": 45000,
+  "model_metrics": {
+    "HOG + Linear SVM": {
+      "Accuracy": 0.5056,
+      "Precision (macro)": 0.49831088918335514,
+      "Recall (macro)": 0.5056,
+      "F1-score (macro)": 0.49728427491598826
+    },
+    "CNN": {
+      "Accuracy": 0.7647,
+      "Precision (macro)": 0.7756458221871304,
+      "Recall (macro)": 0.7647,
+      "F1-score (macro)": 0.7610999251895453
+    }
+  },
+  "agreement": 0.5086
+}
